@@ -7,6 +7,19 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [1.26.211] — 2026-11-30
+
+### Framework Upgrade to Symfony 8.2 (v8.2.0)
+- **Symfony Framework & Components Upgrade (`composer.json`, `composer.lock`)**:
+  - Upgraded all Symfony framework components from 8.1 to Symfony 8.2.0.
+  - Updated recipes via Symfony Flex: configured official CSRF protection in `config/packages/csrf_protection.yaml` (`stateless_token_ids` for `submit`, `authenticate`, `logout`, `switch_user`).
+  - Added configuration schema reference `config/schema.json` and updated `config/reference.php`.
+- **Deprecations & Architecture Hardening (`src/Controller/ContentController.php`)**:
+  - Migrated `Symfony\Component\EventDispatcher\EventDispatcherInterface` to `Symfony\Contracts\EventDispatcher\EventDispatcherInterface`.
+  - Hardened multi-tenant testing isolation against kernel reboot in `Cycle102AutomationFlowHardeningTest`.
+- **Continuous Integration & Test Suite**:
+  - All 2,389 tests passing under Symfony 8.2 with zero errors and zero failures.
+
 ## [1.26.210] — 2026-11-06
 
 ### Form Submissions Batch Operations, Status Filtering, CSV Export & UI Hardening (Cycle #140)
