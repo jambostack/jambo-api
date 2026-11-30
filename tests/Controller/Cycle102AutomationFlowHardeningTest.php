@@ -159,6 +159,7 @@ class Cycle102AutomationFlowHardeningTest extends WebTestCase
         $this->assertSame(403, $this->client->getResponse()->getStatusCode());
 
         // View-only member of Project A attempting to delete or run -> 403 and logged in AuditService
+        $this->em = static::getContainer()->get(EntityManagerInterface::class);
         $viewerUser = new User();
         $viewerUser->email = 'viewer_' . bin2hex(random_bytes(4)) . '@test.com';
         $viewerUser->name = 'Viewer User';
@@ -167,6 +168,13 @@ class Cycle102AutomationFlowHardeningTest extends WebTestCase
         $this->em->persist($viewerUser);
 
         $permView = $this->em->getRepository(Permission::class)->findOneBy(['name' => 'project.view']);
+        if (!$permView) {
+            $permView = new Permission();
+            $permView->name = 'project.view';
+            $permView->label = 'Project View';
+            $permView->group = 'project';
+            $this->em->persist($permView);
+        }
         $roleView = new Role();
         $roleView->name = 'ViewerRole_' . bin2hex(random_bytes(3));
         $roleView->permissions->add($permView);
