@@ -6,12 +6,12 @@
 
 # Jambo API
 
-**Open-source headless CMS — Symfony 8 · PHP 8.4 · React 19**
+**Open-source headless CMS — Symfony 8.2 · PHP 8.4 · React 19**
 
-[![Version](https://img.shields.io/badge/version-1.26.51-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.26.211-blue.svg)](CHANGELOG.md)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-2fcf8f.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![PHP](https://img.shields.io/badge/PHP-8.4%20%7C%208.5-777BB4?logo=php&logoColor=white)](https://php.net)
-[![Symfony](https://img.shields.io/badge/Symfony-8.0-000000?logo=symfony&logoColor=white)](https://symfony.com)
+[![Symfony](https://img.shields.io/badge/Symfony-8.2-000000?logo=symfony&logoColor=white)](https://symfony.com)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![Database](https://img.shields.io/badge/Doctrine%20ORM-MySQL%20%7C%20PostgreSQL%20%7C%20SQLite-4479A1)](https://www.doctrine-project.org)
 
@@ -172,7 +172,7 @@ Most headless CMS platforms lock you into a single project per instance or charg
 
 | | |
 |---|---|
-| Backend | **PHP 8.4** + **Symfony 8** |
+| Backend | **PHP 8.4** + **Symfony 8.2** |
 | ORM | **Doctrine ORM 3** + Migrations |
 | Database | MySQL 8 · PostgreSQL 14 · SQLite |
 | Search | **Meilisearch** |
@@ -342,6 +342,7 @@ Full reference → [docs.jambostack.site/api/introduction](https://docs.jambosta
 - [x] **v1.25** : Bac à sable Twig hermétique (`NativeTwigSecurityPolicy`) & perfectionnement de l'AI Schema Studio
 - [x] **v1.26** : Moteur d'hébergement statique sandboxé, résilience stockage multi-cloud & invalidation de cache instantanée
 - [x] **v1.26.47 (Hardening & Security)** : Durcissement global des payloads JSON (`\Throwable`), sécurisation des paramètres UUID (404 propre), isolation stricte tenant OAuth2, uploads TUS résilients et protections d'intégrité utilisateurs/rôles
+- [x] **v1.26.211** : Migration vers Symfony 8.2 (v8.2.0), standardisation CSRF stateless et durcissement multi-tenant
 - [ ] Jambo Cloud (hébergement infogéré multi-régions)
 
 👉 **Spécifications fonctionnelles complètes : [ROADMAP.md](ROADMAP.md)**
